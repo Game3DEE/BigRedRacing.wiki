@@ -79,11 +79,11 @@ This wiki documents the purpose and formats of all files in a normal BRR install
 | Files | Description |
 | --- | --- |
 | COPYIT.BAT | |
-| DOS4GW.EXE | [DOS/4G](https://en.wikipedia.org/wiki/DOS/4G) DOS extender |
-| KEY.DLL | |
-| MOUSE.DLL | |
-| TIMER.DLL | |
-| RACING.EXE | Main game DOS executable |
-| VALID.BIN | |
 | VIDEO.BAT | |
+| DOS4GW.EXE | [DOS/4G](https://en.wikipedia.org/wiki/DOS/4G) DOS extender |
+| RACING.EXE | Main game DOS executable |
+| KEY.DLL | Windows DLL for keyboard handling |
+| MOUSE.DLL | Windows DLL for mouse handling |
+| TIMER.DLL | Windows DLL for timers |
 | WINRACE.EXE | Main game Windows executable |
+| VALID.BIN | |
