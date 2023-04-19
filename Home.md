@@ -17,12 +17,7 @@ This wiki documents the purpose and formats of all files in a normal BRR install
 | Files | Description |
 | --- | --- |
 | ALWAYS.WAP | Archive file that is always loaded into the game (regardless of screen) |
-| ATV.VHC | Archive file for ATV vehicle |
-| BEETLE.VHC | Archive file for BEETLE vehicle |
-| BUGGY.VHC | Archive file for BUGGY vehicle |
-| CABBET.VHC | Archive file for CABBET vehicle |
-| CABMINI.VHC | Archive file for CABMINI vehicle |
-| CAT.VHC | Archive file for CAT vehicle |
+| *.VHC | [Vehicle archives](Vehicle-archive) |
 | *.CFG | Configuration files; DEFAULT is the default, others used when filename matches username entered on startup |
 | CARSCN.SCN | Archive for Vehicle selection screen |
 | CHARSCN.SCN | Archive for Character selection screen |
@@ -36,27 +31,17 @@ This wiki documents the purpose and formats of all files in a normal BRR install
 | CITY2.LEV | |
 | CITY3.LEV | |
 | CITY4.LEV | |
-| COPTER.VHC | Archive file for COPTER vehicle |
 | DIRT.ENV | Archive of shared assets for dirt environments |
 | DIRT1.LEV | Archive of level DIRT1 assets |
 | DIRT2.LEV | Archive of level DIRT2 assets |
 | DIRT3.LEV | Archive of level DIRT3 assets |
-| FEHELI.VHC | |
 | FEJEEP.WAP | |
 | GAMESCN.SCN | |
 | GLOBESCN.SCN | |
-| HELI.VHC | |
-| HOVCAR.VHC | |
-| INFLATE.VHC | |
 | INGAME.WAP | |
-| JCB.VHC | |
-| JEEP.VHC | |
-| JETCAR.VHC | |
 | KEYSCN.SCN | |
 | LANDSCN.SCN | |
 | LOGOSCN.SCN | |
-| MINI.VHC | |
-| MONS.VHC | |
 | MOON.ENV | |
 | MOON1.LEV | |
 | MOON2.LEV | |
@@ -64,7 +49,6 @@ This wiki documents the purpose and formats of all files in a normal BRR install
 | NAMESCN.SCN | |
 | NETSCN.SCN | |
 | OPTSCN.SCN | |
-| PLOUGH.VHC | |
 | README.* | Localized README file |
 | RECOSCN.SCN | |
 | RESULSCN.SCN | |
@@ -82,7 +66,6 @@ This wiki documents the purpose and formats of all files in a normal BRR install
 | SNOW1.LEV | |
 | SNOW2.LEV | |
 | SNOW3.LEV | |
-| SNOWCAT.VHC | |
 | SOUNDSCN.SCN | |
 | STUCKSCN.SCN | |
 | TEAMS.TEA | |
@@ -90,8 +73,6 @@ This wiki documents the purpose and formats of all files in a normal BRR install
 | TEST1.LEV | |
 | TOURN.WAP | |
 | TRAKSCN.SCN | |
-| TRUCK.VHC | |
-| UFO.VHC | |
 | VICTORY.MVI | |
 | WATER.ENV | |
 | WATER1.LEV | |
