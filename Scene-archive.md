@@ -4,6 +4,10 @@ Scene files are a [standard BRR archive](Archive) containing all assets required
 
 ## Available scenes
 
+- CARSCN.SCN
+- CHARSCN.SCN
+- CHOOSCN.SCN
+- CONFSCN.SCN
 - GAMESCN.SCN
 - GLOBESCN.SCN
 - KEYSCN.SCN
