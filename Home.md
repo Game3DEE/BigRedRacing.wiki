@@ -56,8 +56,49 @@ This wiki documents the purpose and formats of all files in a normal BRR install
 | LANDSCN.SCN | |
 | LOGOSCN.SCN | |
 | MINI.VHC | |
+| MONS.VHC | |
+| MOON.ENV | |
+| MOON1.LEV | |
+| MOON2.LEV | |
+| MOON3.LEV | |
+| NAMESCN.SCN | |
+| NETSCN.SCN | |
+| OPTSCN.SCN | |
+| PLOUGH.VHC | |
+| README.* | Localized README file |
+| RECOSCN.SCN | |
+| RESULSCN.SCN | |
+| RIG.ENV | |
+| RIG1.LEV | |
+| RIG2.LEV | |
+| RIG3.LEV | |
+| RIG4.LEV | |
+| RNAMESCN.SCN | |
+| RUF.ENV | |
+| RUF1.LEV | |
+| RUF2.LEV | |
+| RUF3.LEV | |
+| SNOW.ENV | |
+| SNOW1.LEV | |
+| SNOW2.LEV | |
+| SNOW3.LEV | |
+| SNOWCAT.VHC | |
+| SOUNDSCN.SCN | |
+| STUCKSCN.SCN | |
+| TEAMS.TEA | |
+| TEST.ENV | |
+| TEST1.LEV | |
+| TOURN.WAP | |
+| TRAKSCN.SCN | |
+| TRUCK.VHC | |
+| UFO.VHC | |
+| VICTORY.MVI | |
+| WATER.ENV | |
+| WATER1.LEV | |
+| WATER2.LEV | |
+| WATER3.LEV | |
 
-| | |
+
 
 ## Multiplayer/modem files
 
@@ -68,6 +109,7 @@ This wiki documents the purpose and formats of all files in a normal BRR install
 | MODEM.INI | |
 | MODEM.LST | |
 
+
 ## Currently Uncategorized
 
 | Files | Description |
@@ -75,4 +117,9 @@ This wiki documents the purpose and formats of all files in a normal BRR install
 | COPYIT.BAT | |
 | DOS4GW.EXE | [DOS/4G](https://en.wikipedia.org/wiki/DOS/4G) DOS extender |
 | KEY.DLL | |
-
+| MOUSE.DLL | |
+| TIMER.DLL | |
+| RACING.EXE | Main game DOS executable |
+| VALID.BIN | |
+| VIDEO.BAT | |
+| WINRACE.EXE | Main game Windows executable |
