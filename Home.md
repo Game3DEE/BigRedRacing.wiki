@@ -19,10 +19,7 @@ This wiki documents the purpose and formats of all files in a normal BRR install
 | ALWAYS.WAP | Archive file that is always loaded into the game (regardless of screen) |
 | *.VHC | [Vehicle archives](Vehicle-archive) |
 | *.CFG | Configuration files; DEFAULT is the default, others used when filename matches username entered on startup |
-| CARSCN.SCN | Archive for Vehicle selection screen |
-| CHARSCN.SCN | Archive for Character selection screen |
-| CHOOSCN.SCN | Archive for "Choose character/Choose logo/define keys/damage" screen |
-| CONFSCN.SCN | Archive for main menu |
+| *.SCN | [Scene archives](Scene-archive) |
 | CHOPPER.ENV | |
 | CHOPPER1.LEV | |
 | CHOPPER1.LEV | |
@@ -36,28 +33,17 @@ This wiki documents the purpose and formats of all files in a normal BRR install
 | DIRT2.LEV | Archive of level DIRT2 assets |
 | DIRT3.LEV | Archive of level DIRT3 assets |
 | FEJEEP.WAP | |
-| GAMESCN.SCN | |
-| GLOBESCN.SCN | |
 | INGAME.WAP | |
-| KEYSCN.SCN | |
-| LANDSCN.SCN | |
-| LOGOSCN.SCN | |
 | MOON.ENV | |
 | MOON1.LEV | |
 | MOON2.LEV | |
 | MOON3.LEV | |
-| NAMESCN.SCN | |
-| NETSCN.SCN | |
-| OPTSCN.SCN | |
 | README.* | Localized README file |
-| RECOSCN.SCN | |
-| RESULSCN.SCN | |
 | RIG.ENV | |
 | RIG1.LEV | |
 | RIG2.LEV | |
 | RIG3.LEV | |
 | RIG4.LEV | |
-| RNAMESCN.SCN | |
 | RUF.ENV | |
 | RUF1.LEV | |
 | RUF2.LEV | |
@@ -66,13 +52,10 @@ This wiki documents the purpose and formats of all files in a normal BRR install
 | SNOW1.LEV | |
 | SNOW2.LEV | |
 | SNOW3.LEV | |
-| SOUNDSCN.SCN | |
-| STUCKSCN.SCN | |
 | TEAMS.TEA | |
 | TEST.ENV | |
 | TEST1.LEV | |
 | TOURN.WAP | |
-| TRAKSCN.SCN | |
 | VICTORY.MVI | |
 | WATER.ENV | |
 | WATER1.LEV | |
