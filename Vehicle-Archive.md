@@ -2,6 +2,29 @@
 
 The vehicle archive uses the general [archive](Archive) format of BRR to group together all files needed to define a vehicle. This consists of 3D models, textures, and configuration.
 
+## Available vehicles
+
+- ATV
+- BEETLE
+- BUGGY
+- CABBET
+- CABMINI
+- CAT
+- COPTER
+- FEHELI
+- HELI
+- HOVCAR
+- INFLATE
+- JCB
+- JEEP
+- JETCAR
+- MINI
+- MONS
+- PLOUGH
+- SNOWCAT
+- TRUCK
+- UFO
+
 ## Files
 
 The archive name is also used in the filenames contained by it, in the table below I'm using `VEHICLE`, but it should be replaced with the vehicle name, e.g. `ATV`, `BEETLE`, etc.
